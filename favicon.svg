@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="SIA Miscreants mark">
+  <rect width="64" height="64" rx="10" fill="#10140f"/>
+  <path d="M7 8h50v8H7z" fill="#50e7ff"/>
+  <path d="M10 47V17h9.5L32 34.1 43.5 17H53v30h-8.5V30.7l-9 12.8h-7L19.5 30.7V47H10z" fill="#b7ff31"/>
+  <path d="M12 51h42v5H12z" fill="#9c6bff"/>
+</svg>
